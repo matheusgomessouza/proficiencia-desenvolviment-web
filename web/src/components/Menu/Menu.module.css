@@ -1,0 +1,42 @@
+.menu {
+  background-color: #ffffff;
+  overflow: hidden;
+
+  border-radius: 4px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+  margin-bottom: 1.5rem;
+}
+
+.menuList {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.menuItem {
+  color: #00420cff;
+  text-align: center;
+
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+
+  transition: background-color 0.2s;
+
+  font-weight: 600;
+}
+
+.menuItem:hover {
+  color: #ffffff;
+  background-color: #199f31;
+}
+
+.menuItem.active {
+
+  background-color: #00420cff;
+
+  font-weight: 900;
+}
